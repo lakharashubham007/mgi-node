@@ -1,0 +1,211 @@
+[
+  {
+    "_id": "699af1fa6e4c0696fde19b91",
+    "title": "Dashboard",
+    "iconStyle": "<i className='la la-home' />",
+    "to": "dashboard",
+    "parent_module_id": "1",
+    "module_menu_priority": "1",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.407Z",
+    "updatedAt": "2026-02-22T12:09:30.407Z"
+  },
+  {
+    "_id": "699af1fa6e4c0696fde19b92",
+    "title": "Main Menu",
+    "parent_module_id": "-1",
+    "module_id": "1",
+    "module_priority": "1",
+    "classChange": "menu-title",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.407Z",
+    "updatedAt": "2026-02-22T12:09:30.407Z"
+  },
+  {
+    "_id": "699af1fa6e4c0696fde19b93",
+    "title": "Employee Management",
+    "parent_module_id": "-1",
+    "module_id": "13",
+    "module_priority": "2",
+    "classChange": "menu-title",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.407Z",
+    "updatedAt": "2026-02-22T12:09:30.407Z"
+  },
+  {
+    "_id": "699af1fa6e4c0696fde19b94",
+    "title": "Employees",
+    "iconStyle": "<i className='la la-users' />",
+    "parent_module_id": "13",
+    "module_menu_priority": "1",
+    "classsChange": "mm-collapse",
+    "hasMenu": false,
+    "content": [
+      {
+        "title": "Add New Employee",
+        "to": "admins/create-admin"
+      },
+      {
+        "title": "Employee List",
+        "to": "admins/get-admins"
+      }
+    ],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.407Z",
+    "updatedAt": "2026-02-22T12:09:30.407Z"
+  },
+  {
+    "_id": "699af1fa6e4c0696fde19b95",
+    "title": "Access Control",
+    "parent_module_id": "-1",
+    "module_id": "14",
+    "module_priority": "3",
+    "classChange": "menu-title",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.408Z",
+    "updatedAt": "2026-02-22T12:09:30.408Z"
+  },
+  {
+    "_id": "699af1fa6e4c0696fde19b96",
+    "title": "Role Management",
+    "iconStyle": "<i className='la la-shield' />",
+    "parent_module_id": "14",
+    "module_menu_priority": "1",
+    "classsChange": "mm-collapse",
+    "hasMenu": false,
+    "content": [
+      {
+        "title": "Create Role",
+        "to": "roles/create-role"
+      },
+      {
+        "title": "Role List",
+        "to": "roles/get-roles"
+      }
+    ],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.408Z",
+    "updatedAt": "2026-02-22T12:09:30.408Z"
+  },
+  {
+    "_id": "699af1fa6e4c0696fde19b97",
+    "title": "Product Management",
+    "parent_module_id": "-1",
+    "module_id": "15",
+    "module_priority": "4",
+    "classChange": "menu-title",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.408Z",
+    "updatedAt": "2026-02-22T12:09:30.408Z"
+  },
+  {
+    "_id": "699af1fa6e4c0696fde19b98",
+    "title": "Products",
+    "iconStyle": "<i className='la la-box' />",
+    "parent_module_id": "15",
+    "module_menu_priority": "1",
+    "classsChange": "mm-collapse",
+    "hasMenu": false,
+    "content": [
+      {
+        "title": "Add New Product",
+        "to": "products/add-product"
+      },
+      {
+        "title": "Product List",
+        "to": "products/list-products"
+      },
+      {
+        "title": "Master Management",
+        "to": "products/master-management"
+      }
+    ],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.408Z",
+    "updatedAt": "2026-02-22T12:09:30.408Z"
+  },
+  {
+    "_id": "699af1fa6e4c0696fde19b99",
+    "title": "Categories",
+    "iconStyle": "<i className='la la-th-large' />",
+    "parent_module_id": "15",
+    "module_menu_priority": "2",
+    "classsChange": "mm-collapse",
+    "hasMenu": false,
+    "content": [
+      {
+        "title": "Categories",
+        "to": "categories"
+      },
+      {
+        "title": "Subcategories",
+        "to": "subcategories"
+      }
+    ],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.408Z",
+    "updatedAt": "2026-02-22T12:09:30.408Z"
+  },
+  {
+    "_id": "699b08ff97a1d8f669060326",
+    "title": "Units",
+    "iconStyle": "<i className='la la-balance-scale' />",
+    "to": "units",
+    "parent_module_id": "15",
+    "module_menu_priority": "5",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.407Z",
+    "updatedAt": "2026-02-22T12:09:30.407Z"
+  },
+  {
+    "_id": "699b094397a1d8f669060327",
+    "title": "Brands",
+    "iconStyle": "<i className='la la-tag' />",
+    "to": "brands",
+    "parent_module_id": "15",
+    "module_menu_priority": "4",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.407Z",
+    "updatedAt": "2026-02-22T12:09:30.407Z"
+  },
+  {
+    "_id": "699b095c97a1d8f669060328",
+    "title": "Variants",
+    "iconStyle": "<i className='la la-code-branch' />",
+    "to": "variants",
+    "parent_module_id": "15",
+    "module_menu_priority": "7",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.407Z",
+    "updatedAt": "2026-02-22T12:09:30.407Z"
+  },
+  {
+    "_id": "699b09e197a1d8f66906032a",
+    "title": "Tax",
+    "iconStyle": "<i className='la la-percent' />",
+    "to": "taxes",
+    "parent_module_id": "15",
+    "module_menu_priority": "6",
+    "hasMenu": false,
+    "content": [],
+    "__v": 0,
+    "createdAt": "2026-02-22T12:09:30.407Z",
+    "updatedAt": "2026-02-22T12:09:30.407Z"
+  }
+]

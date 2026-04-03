@@ -1,0 +1,78 @@
+[
+  {
+    "_id": "6997eaea28a44bad6c45cdf3",
+    "name": "Super Admin",
+    "permissionIds": [
+      "699af1f96e4c0696fde19b7f",
+      "699af1f96e4c0696fde19b80",
+      "699af1f96e4c0696fde19b81",
+      "699af1f96e4c0696fde19b82",
+      "699af1f96e4c0696fde19b83",
+      "699af1f96e4c0696fde19b84",
+      "699af1f96e4c0696fde19b85",
+      "699af1f96e4c0696fde19b86",
+      "699af1f96e4c0696fde19b87",
+      "699af1f96e4c0696fde19b88",
+      "699af1f96e4c0696fde19b89",
+      "699af1f96e4c0696fde19b8a",
+      "699af1f96e4c0696fde19b8b",
+      "699af1f96e4c0696fde19b8c",
+      "699af1f96e4c0696fde19b8d"
+    ],
+    "sidebarMenuIds": [
+      "699af1fa6e4c0696fde19b91",
+      "699af1fa6e4c0696fde19b92",
+      "699af1fa6e4c0696fde19b93",
+      "699af1fa6e4c0696fde19b94",
+      "699af1fa6e4c0696fde19b95",
+      "699af1fa6e4c0696fde19b96",
+      "699af1fa6e4c0696fde19b97",
+      "699af1fa6e4c0696fde19b98",
+      "699af1fa6e4c0696fde19b99",
+      "699b08ff97a1d8f669060326",
+      "699b095c97a1d8f669060328",
+      "699b094397a1d8f669060327",
+      "699b09e197a1d8f66906032a"
+    ],
+    "isDefault": true,
+    "status": true,
+    "createdAt": "2026-02-20T05:02:34.507Z",
+    "updatedAt": "2026-02-22T13:51:51.878Z",
+    "__v": 0
+  },
+  {
+    "_id": "6999dfe8911d7d6f2dda2ee6",
+    "name": "Manager",
+    "permissionIds": [
+      "6998e4dd2872cd2b165be436",
+      "6998e4dd2872cd2b165be437",
+      "6998e4dd2872cd2b165be438",
+      "6998e4dd2872cd2b165be439",
+      "6998e4dd2872cd2b165be43a",
+      "6998e4dd2872cd2b165be43b",
+      "6998e4dd2872cd2b165be43c",
+      "6998e4dd2872cd2b165be43d",
+      "6998e4dd2872cd2b165be43e"
+    ],
+    "sidebarMenuIds": [
+      "6998e4de2872cd2b165be448",
+      "6998e4de2872cd2b165be44b",
+      "6998e4de2872cd2b165be44f",
+      "6998e4de2872cd2b165be450",
+      "69991bcfd3291866e38c0095",
+      "699922c6d3291866e38c0096",
+      "699925f9d3291866e38c0098",
+      "6999294dd3291866e38c009a",
+      "6998e4de2872cd2b165be449",
+      "6998e4de2872cd2b165be44a",
+      "6998e4de2872cd2b165be44c",
+      "6998e4de2872cd2b165be44e"
+    ],
+    "isDefault": false,
+    "status": true,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T16:40:08.064Z",
+    "updatedAt": "2026-02-21T16:40:08.064Z",
+    "__v": 0
+  }
+]

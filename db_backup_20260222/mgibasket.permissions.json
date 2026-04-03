@@ -1,0 +1,170 @@
+[{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a654"
+  },
+  "name": "Create Role",
+  "key": "CREATE_ROLE",
+  "module": "ROLE",
+  "route": "create-role",
+  "description": "Allows creating a new role",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.787Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.787Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a655"
+  },
+  "name": "View Roles",
+  "key": "VIEW_ROLES",
+  "module": "ROLE",
+  "route": "get-roles",
+  "description": "Allows viewing roles list",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.787Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.787Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a656"
+  },
+  "name": "View Single Role",
+  "key": "VIEW_ROLE",
+  "module": "ROLE",
+  "route": "get-role",
+  "description": "Allows viewing a single role",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a657"
+  },
+  "name": "Update Role",
+  "key": "UPDATE_ROLE",
+  "module": "ROLE",
+  "route": "update-role",
+  "description": "Allows updating an existing role",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a658"
+  },
+  "name": "Delete Role",
+  "key": "DELETE_ROLE",
+  "module": "ROLE",
+  "route": "delete-role",
+  "description": "Allows deleting a role",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a659"
+  },
+  "name": "View Permissions",
+  "key": "VIEW_PERMISSIONS",
+  "module": "ROLE",
+  "route": "get-permissions",
+  "description": "Allows viewing permissions list during role creation",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a65a"
+  },
+  "name": "Create Vendor",
+  "key": "create_vendors",
+  "module": "VENDOR",
+  "route": "add-vendor",
+  "description": "Allows creating a new vendor",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a65b"
+  },
+  "name": "Read Vendors",
+  "key": "read_vendors",
+  "module": "VENDOR",
+  "route": "all-vendors",
+  "description": "Allows viewing vendor lists and details",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a65c"
+  },
+  "name": "Update Vendor",
+  "key": "update_vendors",
+  "module": "VENDOR",
+  "route": "update-vendor",
+  "description": "Allows updating vendor information and status",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699c08d75ad4dbb53396a65d"
+  },
+  "name": "Delete Vendor",
+  "key": "delete_vendors",
+  "module": "VENDOR",
+  "route": "delete-vendor",
+  "description": "Allows deleting a vendor completely",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-23T07:59:19.788Z"
+  }
+}]

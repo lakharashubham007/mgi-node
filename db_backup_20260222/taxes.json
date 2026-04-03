@@ -1,0 +1,33 @@
+[
+  {
+    "_id": "69992780d5d4dd8941b38a57",
+    "name": "GST 12%",
+    "status": true,
+    "isDeleted": true,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T03:33:20.339Z",
+    "updatedAt": "2026-02-21T03:34:10.367Z",
+    "__v": 0,
+    "updatedBy": "69979d179c0a051c08e0add9"
+  },
+  {
+    "_id": "6999280dd5d4dd8941b38a71",
+    "name": "GST(18%)",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T03:35:41.499Z",
+    "updatedAt": "2026-02-21T03:35:41.499Z",
+    "__v": 0
+  },
+  {
+    "_id": "69992819d5d4dd8941b38a7a",
+    "name": "CGST(9%)",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T03:35:53.597Z",
+    "updatedAt": "2026-02-21T03:35:53.597Z",
+    "__v": 0
+  }
+]

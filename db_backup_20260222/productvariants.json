@@ -1,0 +1,182 @@
+[
+  {
+    "_id": "6999bee0911d7d6f2dda2518",
+    "productId": "6999bee0911d7d6f2dda2516",
+    "sku": "CAB-1601",
+    "attributes": [
+      {
+        "variantTypeId": "6999add3dd7f3ad810cd5f89",
+        "valueId": "6999ade8dd7f3ad810cd5f9a",
+        "_id": "6999bee0911d7d6f2dda2519"
+      }
+    ],
+    "pricing": {
+      "mrp": 100,
+      "sellingPrice": 100,
+      "costPrice": 100,
+      "taxId": "69992819d5d4dd8941b38a7a",
+      "discountType": "Fixed",
+      "discountValue": 0
+    },
+    "inventory": {
+      "quantity": 100,
+      "minStock": 100
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "__v": 0,
+    "createdAt": "2026-02-21T14:19:12.568Z",
+    "updatedAt": "2026-02-21T14:19:12.568Z"
+  },
+  {
+    "_id": "6999bee0911d7d6f2dda251a",
+    "productId": "6999bee0911d7d6f2dda2516",
+    "sku": "CAB-8069",
+    "attributes": [
+      {
+        "variantTypeId": "6999add3dd7f3ad810cd5f89",
+        "valueId": "6999adefdd7f3ad810cd5fa3",
+        "_id": "6999bee0911d7d6f2dda251b"
+      }
+    ],
+    "pricing": {
+      "mrp": 100,
+      "sellingPrice": 100,
+      "costPrice": 100,
+      "taxId": "69992819d5d4dd8941b38a7a",
+      "discountType": "Fixed",
+      "discountValue": 0
+    },
+    "inventory": {
+      "quantity": 100,
+      "minStock": 100
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "__v": 0,
+    "createdAt": "2026-02-21T14:19:12.568Z",
+    "updatedAt": "2026-02-21T14:19:12.568Z"
+  },
+  {
+    "_id": "6999bee0911d7d6f2dda251c",
+    "productId": "6999bee0911d7d6f2dda2516",
+    "sku": "CAB-2220",
+    "attributes": [
+      {
+        "variantTypeId": "6999add3dd7f3ad810cd5f89",
+        "valueId": "6999adf9dd7f3ad810cd5fac",
+        "_id": "6999bee0911d7d6f2dda251d"
+      }
+    ],
+    "pricing": {
+      "mrp": 100,
+      "sellingPrice": 100,
+      "costPrice": 100,
+      "taxId": "69992819d5d4dd8941b38a7a",
+      "discountType": "Fixed",
+      "discountValue": 0
+    },
+    "inventory": {
+      "quantity": 100,
+      "minStock": 100
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "__v": 0,
+    "createdAt": "2026-02-21T14:19:12.568Z",
+    "updatedAt": "2026-02-21T14:19:12.568Z"
+  },
+  {
+    "_id": "6999e34cfd5ec92ad2db4424",
+    "productId": "6999e34bfd5ec92ad2db4422",
+    "sku": "SUJ-6060",
+    "attributes": [
+      {
+        "variantTypeId": "6999add3dd7f3ad810cd5f89",
+        "valueId": "6999ade8dd7f3ad810cd5f9a",
+        "_id": "6999e34cfd5ec92ad2db4425"
+      }
+    ],
+    "pricing": {
+      "mrp": 100,
+      "sellingPrice": 100,
+      "costPrice": 100,
+      "taxId": "69992819d5d4dd8941b38a7a",
+      "discountType": "Fixed",
+      "discountValue": 0
+    },
+    "inventory": {
+      "quantity": 100,
+      "minStock": 100
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "6999e00b911d7d6f2dda2f04",
+    "__v": 0,
+    "createdAt": "2026-02-21T16:54:36.171Z",
+    "updatedAt": "2026-02-21T16:54:36.171Z"
+  },
+  {
+    "_id": "6999e34cfd5ec92ad2db4426",
+    "productId": "6999e34bfd5ec92ad2db4422",
+    "sku": "SUJ-9686",
+    "attributes": [
+      {
+        "variantTypeId": "6999add3dd7f3ad810cd5f89",
+        "valueId": "6999adefdd7f3ad810cd5fa3",
+        "_id": "6999e34cfd5ec92ad2db4427"
+      }
+    ],
+    "pricing": {
+      "mrp": 100,
+      "sellingPrice": 100,
+      "costPrice": 100,
+      "taxId": "69992819d5d4dd8941b38a7a",
+      "discountType": "Fixed",
+      "discountValue": 0
+    },
+    "inventory": {
+      "quantity": 100,
+      "minStock": 100
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "6999e00b911d7d6f2dda2f04",
+    "__v": 0,
+    "createdAt": "2026-02-21T16:54:36.171Z",
+    "updatedAt": "2026-02-21T16:54:36.171Z"
+  },
+  {
+    "_id": "6999e34cfd5ec92ad2db4428",
+    "productId": "6999e34bfd5ec92ad2db4422",
+    "sku": "SUJ-2102",
+    "attributes": [
+      {
+        "variantTypeId": "6999add3dd7f3ad810cd5f89",
+        "valueId": "6999adf9dd7f3ad810cd5fac",
+        "_id": "6999e34cfd5ec92ad2db4429"
+      }
+    ],
+    "pricing": {
+      "mrp": 100,
+      "sellingPrice": 100,
+      "costPrice": 100,
+      "taxId": "69992819d5d4dd8941b38a7a",
+      "discountType": "Fixed",
+      "discountValue": 0
+    },
+    "inventory": {
+      "quantity": 100,
+      "minStock": 100
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "6999e00b911d7d6f2dda2f04",
+    "__v": 0,
+    "createdAt": "2026-02-21T16:54:36.171Z",
+    "updatedAt": "2026-02-21T16:54:36.171Z"
+  }
+]

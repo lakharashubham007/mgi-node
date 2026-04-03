@@ -1,0 +1,98 @@
+[
+  {
+    "_id": "69991ff49a4b1ddc99c0f6fc",
+    "name": "Final Test Brand v2",
+    "status": true,
+    "isDeleted": true,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "final-test-brand",
+    "createdAt": "2026-02-21T03:01:08.390Z",
+    "updatedAt": "2026-02-21T03:02:27.008Z",
+    "__v": 0,
+    "updatedBy": "69979d179c0a051c08e0add9"
+  },
+  {
+    "_id": "699920c19a4b1ddc99c0f716",
+    "name": "Amul",
+    "logo": "uploads/products/logo-1771643073841-471775590.jpeg",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "amul",
+    "createdAt": "2026-02-21T03:04:33.855Z",
+    "updatedAt": "2026-02-21T03:04:33.855Z",
+    "__v": 0
+  },
+  {
+    "_id": "6999214f9a4b1ddc99c0f71f",
+    "name": "Fortune",
+    "logo": "uploads/products/logo-1771643215893-895759266.jpg",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "fortune",
+    "createdAt": "2026-02-21T03:06:55.895Z",
+    "updatedAt": "2026-02-21T03:06:55.895Z",
+    "__v": 0
+  },
+  {
+    "_id": "699921619a4b1ddc99c0f728",
+    "name": "Haldiram",
+    "logo": "uploads/products/logo-1771643233554-527156485.png",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "haldiram",
+    "createdAt": "2026-02-21T03:07:13.557Z",
+    "updatedAt": "2026-02-21T03:07:13.557Z",
+    "__v": 0
+  },
+  {
+    "_id": "699921739a4b1ddc99c0f731",
+    "name": "Coca Cola",
+    "logo": "uploads/products/logo-1771643251016-87040002.png",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "coca-cola",
+    "createdAt": "2026-02-21T03:07:31.021Z",
+    "updatedAt": "2026-02-21T03:07:31.021Z",
+    "__v": 0
+  },
+  {
+    "_id": "699921989a4b1ddc99c0f73a",
+    "name": "India Gate",
+    "logo": "uploads/products/logo-1771643288954-997744374.jpeg",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "india-gate",
+    "createdAt": "2026-02-21T03:08:08.958Z",
+    "updatedAt": "2026-02-21T03:08:08.958Z",
+    "__v": 0
+  },
+  {
+    "_id": "699921bc9a4b1ddc99c0f747",
+    "name": "Brand",
+    "status": true,
+    "isDeleted": true,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "new",
+    "createdAt": "2026-02-21T03:08:44.907Z",
+    "updatedAt": "2026-02-21T03:09:11.565Z",
+    "__v": 0,
+    "logo": "uploads/products/logo-1771643347660-182501368.jpeg",
+    "updatedBy": "69979d179c0a051c08e0add9"
+  },
+  {
+    "_id": "6999e265fd5ec92ad2db436d",
+    "name": "Aashirwad",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "6999e00b911d7d6f2dda2f04",
+    "slug": "aashirwad",
+    "createdAt": "2026-02-21T16:50:45.135Z",
+    "updatedAt": "2026-02-21T16:50:45.135Z",
+    "__v": 0
+  }
+]

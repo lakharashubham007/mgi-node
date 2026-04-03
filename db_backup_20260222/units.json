@@ -1,0 +1,59 @@
+[
+  {
+    "_id": "699923a030da6cfad367f258",
+    "name": "Kilogram Pro",
+    "shortName": "kg-pro",
+    "status": true,
+    "isDeleted": true,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T03:16:48.604Z",
+    "updatedAt": "2026-02-21T03:18:04.424Z",
+    "__v": 0,
+    "updatedBy": "69979d179c0a051c08e0add9"
+  },
+  {
+    "_id": "6999243530da6cfad367f272",
+    "name": "Piece",
+    "shortName": "pc",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T03:19:17.331Z",
+    "updatedAt": "2026-02-21T03:19:17.331Z",
+    "__v": 0
+  },
+  {
+    "_id": "6999247030da6cfad367f27b",
+    "name": "Kilogram",
+    "shortName": "Kg",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T03:20:16.228Z",
+    "updatedAt": "2026-02-21T03:20:16.228Z",
+    "__v": 0
+  },
+  {
+    "_id": "6999247f30da6cfad367f284",
+    "name": "Leter",
+    "shortName": "l",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T03:20:31.432Z",
+    "updatedAt": "2026-02-21T03:21:14.061Z",
+    "__v": 0,
+    "updatedBy": "69979d179c0a051c08e0add9"
+  },
+  {
+    "_id": "6999248630da6cfad367f28d",
+    "name": "Gram",
+    "shortName": "g",
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "createdAt": "2026-02-21T03:20:38.830Z",
+    "updatedAt": "2026-02-21T03:20:38.830Z",
+    "__v": 0
+  }
+]

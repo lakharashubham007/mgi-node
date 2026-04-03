@@ -1,0 +1,193 @@
+[
+  {
+    "_id": "69998229577a6c31bbd71ef1",
+    "name": "Organic Basmati Rice - 5kg Premium Pack",
+    "description": "Grown in the foothills of the Himalayas, this aged basmati rice offers superior aroma and extra-long grains. Certified organic.",
+    "categoryId": "699919e1cfa3b01f97b5a32e",
+    "subCategoryId": "69991a23cfa3b01f97b5a349",
+    "brandId": "699921989a4b1ddc99c0f73a",
+    "unitId": "6999243530da6cfad367f272",
+    "productType": "Single",
+    "pricing": {
+      "mrp": 1150,
+      "sellingPrice": 850,
+      "costPrice": 600,
+      "taxId": "6999280dd5d4dd8941b38a71",
+      "discountType": "Fixed",
+      "discountValue": 0,
+      "quantity": 200,
+      "sku": "ORG-8973",
+      "minStock": 20
+    },
+    "images": {
+      "thumbnail": "uploads/products/image-1771668009247-480597205.jpeg",
+      "gallery": []
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "organic-basmati-rice-5kg-premium-pack",
+    "createdAt": "2026-02-21T10:00:09.473Z",
+    "updatedAt": "2026-02-21T10:00:09.473Z",
+    "__v": 0
+  },
+  {
+    "_id": "69998517577a6c31bbd72056",
+    "name": "Basmati Rice",
+    "description": "rice",
+    "categoryId": "6998ede5cfa3b01f97b5a137",
+    "subCategoryId": "6998ef0ecfa3b01f97b5a1db",
+    "brandId": "699921989a4b1ddc99c0f73a",
+    "unitId": "6999247030da6cfad367f27b",
+    "productType": "Single",
+    "pricing": {
+      "mrp": 120,
+      "sellingPrice": 80,
+      "costPrice": 100,
+      "taxId": "69992819d5d4dd8941b38a7a",
+      "discountType": "Fixed",
+      "discountValue": 0,
+      "quantity": 5,
+      "sku": "BAS-4914",
+      "minStock": 5
+    },
+    "images": {
+      "thumbnail": "uploads/products/image-1771668759534-987841407.jpeg",
+      "gallery": [
+        "uploads/products/images-1771668759535-25891299.jpeg",
+        "uploads/products/images-1771668759535-152784570.png"
+      ]
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "basmati-rice",
+    "createdAt": "2026-02-21T10:12:39.750Z",
+    "updatedAt": "2026-02-21T10:12:39.750Z",
+    "__v": 0
+  },
+  {
+    "_id": "6999a6f7dd7f3ad810cd5cfe",
+    "name": "Coca Cola",
+    "description": "soft drink",
+    "categoryId": "6998ef3dcfa3b01f97b5a20a",
+    "subCategoryId": "6998ef6ecfa3b01f97b5a238",
+    "brandId": "699921739a4b1ddc99c0f731",
+    "unitId": "6999247f30da6cfad367f284",
+    "productType": "Single",
+    "pricing": {
+      "mrp": 50,
+      "sellingPrice": 40,
+      "costPrice": 35,
+      "taxId": "69992819d5d4dd8941b38a7a",
+      "discountType": "Fixed",
+      "discountValue": 0,
+      "quantity": 20,
+      "sku": "COC-3925",
+      "minStock": 50
+    },
+    "images": {
+      "thumbnail": "uploads/products/image-1771677431624-472743233.jpeg",
+      "gallery": []
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "coca-cola",
+    "createdAt": "2026-02-21T12:37:11.935Z",
+    "updatedAt": "2026-02-21T12:37:11.935Z",
+    "__v": 0
+  },
+  {
+    "_id": "6999be1e91a57dcc2166a1f7",
+    "name": "Aloo",
+    "description": "aloo",
+    "categoryId": "6998edebcfa3b01f97b5a140",
+    "subCategoryId": "6998ee02cfa3b01f97b5a15b",
+    "unitId": "6999247030da6cfad367f27b",
+    "productType": "Single",
+    "pricing": {
+      "mrp": 100,
+      "sellingPrice": 150,
+      "costPrice": 102,
+      "taxId": "6999280dd5d4dd8941b38a71",
+      "discountType": "Fixed",
+      "discountValue": 0,
+      "quantity": 100,
+      "sku": "ALO-7749",
+      "minStock": 100
+    },
+    "images": {
+      "thumbnail": "uploads/products/image-1771683358499-163205611.jpg",
+      "gallery": []
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "aloo",
+    "createdAt": "2026-02-21T14:15:58.751Z",
+    "updatedAt": "2026-02-21T14:15:58.751Z",
+    "__v": 0
+  },
+  {
+    "_id": "6999bee0911d7d6f2dda2516",
+    "name": "Cabbage",
+    "description": "cabbage\r\n",
+    "categoryId": "6998edebcfa3b01f97b5a140",
+    "subCategoryId": "6998ee0ccfa3b01f97b5a165",
+    "unitId": "6999247030da6cfad367f27b",
+    "productType": "Variant",
+    "pricing": {
+      "mrp": null,
+      "sellingPrice": null,
+      "costPrice": null,
+      "discountType": "Fixed",
+      "discountValue": 0,
+      "quantity": null,
+      "sku": "",
+      "minStock": 0
+    },
+    "images": {
+      "thumbnail": "uploads/products/image-1771683552212-320465764.jpg",
+      "gallery": []
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "69979d179c0a051c08e0add9",
+    "slug": "cabbage",
+    "createdAt": "2026-02-21T14:19:12.491Z",
+    "updatedAt": "2026-02-21T14:19:12.491Z",
+    "__v": 0
+  },
+  {
+    "_id": "6999e34bfd5ec92ad2db4422",
+    "name": "Suji",
+    "description": "suji",
+    "categoryId": "6999e1d7fd5ec92ad2db4333",
+    "subCategoryId": "6999e243fd5ec92ad2db435b",
+    "brandId": "6999e265fd5ec92ad2db436d",
+    "unitId": "6999247030da6cfad367f27b",
+    "productType": "Variant",
+    "pricing": {
+      "mrp": null,
+      "sellingPrice": null,
+      "costPrice": null,
+      "discountType": "Fixed",
+      "discountValue": 0,
+      "quantity": null,
+      "sku": "",
+      "minStock": 0
+    },
+    "images": {
+      "thumbnail": "uploads/products/image-1771692875419-480088991.jpeg",
+      "gallery": []
+    },
+    "status": true,
+    "isDeleted": false,
+    "createdBy": "6999e00b911d7d6f2dda2f04",
+    "slug": "suji",
+    "createdAt": "2026-02-21T16:54:35.981Z",
+    "updatedAt": "2026-02-21T16:54:35.981Z",
+    "__v": 0
+  }
+]
