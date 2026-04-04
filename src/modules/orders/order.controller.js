@@ -98,6 +98,10 @@ exports.placeOrder = async (req, res) => {
         const groceryCommission = Number(settings.find(s => s.key === 'groceryCommissionPercentage')?.value || 5);
         const foodCommission = Number(settings.find(s => s.key === 'foodCommissionPercentage')?.value || 7);
 
+        // Generate a Master Order Number that binds all vendor sub-orders logically
+        const orderCountCount = await mongoose.model('Order').countDocuments();
+        const masterOrderNumber = `ORD-${Date.now().toString().slice(-6)}-${String(orderCountCount + 1).padStart(4, '0')}`;
+
         const orders = [];
         for (const [vendorId, items] of Object.entries(vendorGroups)) {
             const subtotal = items.reduce((s, i) => s + (i.price * i.quantity), 0);
@@ -125,6 +129,7 @@ exports.placeOrder = async (req, res) => {
                     subtotal: i.price * i.quantity,
                 })),
                 addressId,
+                orderNumber: masterOrderNumber,
                 deliveryAddress,
                 subtotal,
                 totalAmount: subtotal,
@@ -270,9 +275,21 @@ exports.getMyOrders = async (req, res) => {
 exports.getOrderById = async (req, res) => {
     try {
         const order = await Order.findOne({ _id: req.params.id, customerId: req.customer._id })
-            .populate('vendorId', 'businessName phone address');
+            .populate('vendorId', 'businessName phone address email serviceType');
         if (!order) return res.status(404).json({ success: false, message: 'Order not found' });
         res.json({ success: true, order });
+    } catch (err) {
+        res.status(500).json({ success: false, message: err.message });
+    }
+};
+
+exports.getOrdersByOrderNumber = async (req, res) => {
+    try {
+        const orders = await Order.find({ orderNumber: req.params.orderNumber, customerId: req.customer._id })
+            .sort({ createdAt: -1 })
+            .populate('vendorId', 'businessName phone address email serviceType');
+        if (!orders || orders.length === 0) return res.status(404).json({ success: false, message: 'Orders not found' });
+        res.json({ success: true, orders });
     } catch (err) {
         res.status(500).json({ success: false, message: err.message });
     }

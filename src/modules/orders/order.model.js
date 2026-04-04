@@ -23,7 +23,7 @@ const deliveryAddressSchema = new mongoose.Schema({
 }, { _id: false });
 
 const orderSchema = new mongoose.Schema({
-    orderNumber: { type: String, unique: true },
+    orderNumber: { type: String, index: true },
     customerId: { type: mongoose.Schema.Types.ObjectId, ref: 'Customer', required: true },
     vendorId: { type: mongoose.Schema.Types.ObjectId, ref: 'Vendor', required: true },
     items: [orderItemSchema],

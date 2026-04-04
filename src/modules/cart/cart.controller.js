@@ -4,7 +4,7 @@ const VendorProduct = require('../vendorProducts/vendorProduct.model');
 exports.getCart = async (req, res) => {
     try {
         let cart = await Cart.findOne({ customerId: req.customer._id })
-            .populate({ path: 'items.vendorProductId', select: 'name images pricing status' })
+            .populate({ path: 'items.vendorProductId', select: 'name images pricing status masterCategory' })
             .populate({ path: 'items.vendorId', select: 'businessName address.location' });
         if (!cart) cart = { items: [], total: 0 };
 
@@ -54,8 +54,13 @@ exports.addToCart = async (req, res) => {
         }
 
         await cart.save();
-        const total = cart.items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
-        res.json({ success: true, cart, total, itemCount: cart.items.length });
+
+        let populatedCart = await Cart.findById(cart._id)
+            .populate({ path: 'items.vendorProductId', select: 'name images pricing status masterCategory' })
+            .populate({ path: 'items.vendorId', select: 'businessName address.location' });
+
+        const total = populatedCart.items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+        res.json({ success: true, cart: populatedCart, total, itemCount: populatedCart.items.length });
     } catch (err) {
         res.status(500).json({ success: false, message: err.message });
     }
@@ -76,8 +81,13 @@ exports.updateCartItem = async (req, res) => {
             item.quantity = quantity;
         }
         await cart.save();
-        const total = cart.items.reduce((sum, i) => sum + (i.price * i.quantity), 0);
-        res.json({ success: true, cart, total, itemCount: cart.items.length });
+
+        let populatedCart = await Cart.findById(cart._id)
+            .populate({ path: 'items.vendorProductId', select: 'name images pricing status masterCategory' })
+            .populate({ path: 'items.vendorId', select: 'businessName address.location' });
+
+        const total = populatedCart.items.reduce((sum, i) => sum + (i.price * i.quantity), 0);
+        res.json({ success: true, cart: populatedCart, total, itemCount: populatedCart.items.length });
     } catch (err) {
         res.status(500).json({ success: false, message: err.message });
     }
@@ -89,8 +99,13 @@ exports.removeFromCart = async (req, res) => {
         if (!cart) return res.status(404).json({ success: false, message: 'Cart not found' });
         cart.items = cart.items.filter(i => i._id.toString() !== req.params.itemId);
         await cart.save();
-        const total = cart.items.reduce((sum, i) => sum + (i.price * i.quantity), 0);
-        res.json({ success: true, cart, total, itemCount: cart.items.length });
+
+        let populatedCart = await Cart.findById(cart._id)
+            .populate({ path: 'items.vendorProductId', select: 'name images pricing status masterCategory' })
+            .populate({ path: 'items.vendorId', select: 'businessName address.location' });
+
+        const total = populatedCart.items.reduce((sum, i) => sum + (i.price * i.quantity), 0);
+        res.json({ success: true, cart: populatedCart, total, itemCount: populatedCart.items.length });
     } catch (err) {
         res.status(500).json({ success: false, message: err.message });
     }

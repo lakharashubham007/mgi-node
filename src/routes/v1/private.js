@@ -91,6 +91,7 @@ router.delete('/website/cart/remove/:itemId', customerAuth, cartController.remov
 router.delete('/website/cart/clear', customerAuth, cartController.clearCart);
 router.post('/website/orders/place', customerAuth, orderController.placeOrder);
 router.get('/website/orders/my-orders', customerAuth, orderController.getMyOrders);
+router.get('/website/orders/number/:orderNumber', customerAuth, orderController.getOrdersByOrderNumber);
 router.get('/website/orders/:id', customerAuth, orderController.getOrderById);
 router.patch('/website/orders/:id/cancel', customerAuth, orderController.cancelOrder);
 
