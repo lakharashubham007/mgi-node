@@ -194,14 +194,15 @@ exports.vendorRegister = async (req, res) => {
 exports.getMe = async (req, res) => {
     try {
         const user = req.user;
+        const userType = req.userType;
         res.json({
             id: user._id,
-            name: user.userType === 'vendor' ? user.ownerName : user.name,
-            businessName: user.userType === 'vendor' ? user.businessName : undefined,
+            name: userType === 'vendor' ? user.ownerName : user.name,
+            businessName: userType === 'vendor' ? user.businessName : undefined,
             email: user.email,
             role: user.roleId?.name,
             profileImage: user.profileImage,
-            userType: user.userType,
+            userType: userType,
             status: user.status,
             permissions: req.permissions
         });

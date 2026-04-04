@@ -78,6 +78,15 @@ exports.getProfile = async (req, res) => {
     }
 };
 
+exports.logout = async (req, res) => {
+    try {
+        // Here we could implement token blacklisting if needed
+        res.json({ success: true, message: 'Logged out successfully' });
+    } catch (err) {
+        res.status(500).json({ success: false, message: err.message });
+    }
+};
+
 exports.updateProfile = async (req, res) => {
     try {
         const { name, email } = req.body;

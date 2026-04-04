@@ -77,10 +77,19 @@ exports.getBrands = async (req, res) => {
 // GET /website/vendors — all active vendors, sorted by distance if coords provided
 exports.getVendors = async (req, res) => {
     try {
-        const { lat, lng, page = 1, limit = 12 } = req.query;
+        const { lat, lng, page = 1, limit = 12, serviceType } = req.query;
         const pageNum = parseInt(page);
         const limitNum = parseInt(limit);
-        const filter = { status: { $in: ['active', 'approved'] }, isDeleted: { $ne: true } };
+        const filter = { isDeleted: { $ne: true } };
+
+        if (serviceType) {
+            filter.$or = [
+                { serviceType: serviceType },
+                { serviceType: 'Both' },
+                { serviceType: '' },
+                { serviceType: { $exists: false } }
+            ];
+        }
 
         const total = await Vendor.countDocuments(filter);
 
@@ -103,16 +112,24 @@ exports.getVendors = async (req, res) => {
             vendors = allVendors.map(v => {
                 let distance = null;
                 const coords = v.address?.location?.coordinates;
-                if (coords && coords.length === 2) {
+                // coords are [lng, lat]
+                if (coords && coords.length === 2 && coords[0] && coords[1] && lat && lng) {
                     const [vLng, vLat] = coords;
-                    const R = 6371;
+                    const R = 6371; // km
                     const dLat = ((parseFloat(lat) - vLat) * Math.PI) / 180;
                     const dLng = ((parseFloat(lng) - vLng) * Math.PI) / 180;
-                    const a = Math.sin(dLat / 2) ** 2 + Math.cos(vLat * Math.PI / 180) * Math.cos(parseFloat(lat) * Math.PI / 180) * Math.sin(dLng / 2) ** 2;
-                    distance = +(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))).toFixed(1);
+                    const a = Math.sin(dLat / 2) ** 2 + 
+                              Math.cos(vLat * Math.PI / 180) * 
+                              Math.cos(parseFloat(lat) * Math.PI / 180) * 
+                              Math.sin(dLng / 2) ** 2;
+                    distance = +(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))).toFixed(2);
                 }
                 return { ...v, distance };
-            }).sort((a, b) => (a.distance ?? 999) - (b.distance ?? 999));
+            }).sort((a, b) => {
+                if (a.distance === null) return 1;
+                if (b.distance === null) return -1;
+                return a.distance - b.distance;
+            });
 
             // Apply pagination after sorting
             vendors = vendors.slice((pageNum - 1) * limitNum, pageNum * limitNum);
@@ -156,7 +173,6 @@ exports.getHomeProducts = async (req, res) => {
 
         if (lat && lng && lat !== 'null' && lng !== 'null' && lat !== 'undefined') {
             const allVendors = await Vendor.find({
-                status: { $in: ['active', 'approved'] },
                 isDeleted: { $ne: true }
             }).select('_id address.location.coordinates').lean();
 
@@ -171,7 +187,6 @@ exports.getHomeProducts = async (req, res) => {
         } else {
             // If No Location, treat all vendors as "other"
             otherVendorIds = await Vendor.find({
-                status: { $in: ['active', 'approved'] },
                 isDeleted: { $ne: true }
             }).distinct('_id');
         }

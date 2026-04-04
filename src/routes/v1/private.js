@@ -79,6 +79,7 @@ const multerUpload = require('../../middlewares/upload.middleware');
 const profileUpload = multerUpload.single('profileImage');
 
 router.get('/website/customer/profile', customerAuth, customerController.getProfile);
+router.post('/website/customer/logout', customerAuth, customerController.logout);
 router.put('/website/customer/profile', customerAuth, profileUpload, customerController.updateProfile);
 router.post('/website/customer/address', customerAuth, customerController.addAddress);
 router.put('/website/customer/address/:addressId', customerAuth, customerController.updateAddress);

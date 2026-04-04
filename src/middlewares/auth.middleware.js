@@ -35,6 +35,7 @@ const Authentication = async (req, res, next) => {
 
         // Attach permissions to request for easy access in middleware
         req.user = user;
+        req.userType = decoded.type === 'vendor' ? 'vendor' : 'admin';
         req.user.sub = decoded.id; // Map id to sub for the new middleware
         req.permissions = user.roleId?.permissionIds?.map(p => p.key) || [];
 
